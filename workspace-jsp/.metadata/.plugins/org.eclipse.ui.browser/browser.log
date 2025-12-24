@@ -1,0 +1,9 @@
+
+12월 16, 2025 13:14:51.86 NEW SESSION
+12월 16, 2025 13:14:51.87 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 16, 2025 13:14:53.90 [18512:6992:1216/131453.900:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 16, 2025 13:15:17.69 [18512:6992:1216/131517.692:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+12월 16, 2025 13:16:13.12 [18512:6992:1216/131613.128:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+12월 16, 2025 14:54:29.56 [18512:2180:1216/145429.559:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+12월 16, 2025 15:31:30.13 [18512:2180:1216/153130.136:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+12월 16, 2025 18:00:36.36 [18512:2180:1216/180036.364:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost

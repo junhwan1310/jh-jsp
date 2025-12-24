@@ -1,0 +1,5 @@
+package lab.ch01;
+
+public class Base64Servlet {
+
+}

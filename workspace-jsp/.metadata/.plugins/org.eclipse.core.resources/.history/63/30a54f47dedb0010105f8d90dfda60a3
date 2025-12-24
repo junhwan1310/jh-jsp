@@ -1,0 +1,14 @@
+package lab.common;
+
+import java.io.IOException;
+
+import jakarta.servlet.ServletRequest;
+import jakarta.servlet.ServletResponse;
+
+
+public class MyWebFilter implements Filter {
+	
+	@override
+	public void doFilter(ServletRequest arg0, ServletResponse arg1,)
+
+}

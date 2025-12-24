@@ -1,0 +1,10 @@
+package lab.ch01;
+
+public class NPEtest {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
